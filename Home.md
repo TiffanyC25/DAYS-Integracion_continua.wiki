@@ -1,6 +1,6 @@
 # Taller de Integración Continua
 
-Integrantes: Nicolas Salazar, Victor Luna y Tiffany Cardona.
+Integrantes: Nicolas Salazar y Tiffany Cardona.
 
 Propósito: configurar un pipeline de GitHub Actions que compile, pruebe y mida cobertura en cada push, y que impida integrar a main un cambio que rompa el build.
 
